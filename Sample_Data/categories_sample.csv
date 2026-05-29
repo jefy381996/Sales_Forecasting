@@ -1,0 +1,297 @@
+category_id,category_name_en,category_name_ar,subcategory_id,subcategory_name_en,subcategory_name_ar
+1,Fresh Dairy,ألبان طازجة,101,Fresh Milk,حليب طازج
+1,Fresh Dairy,ألبان طازجة,102,UHT Milk,حليب طويل الأجل
+1,Fresh Dairy,ألبان طازجة,103,Laban,لبن
+1,Fresh Dairy,ألبان طازجة,104,Yogurt,زبادي
+1,Fresh Dairy,ألبان طازجة,105,Fresh Cream,قشطة طازجة
+1,Fresh Dairy,ألبان طازجة,106,Labneh,لبنة
+1,Fresh Dairy,ألبان طازجة,107,Buttermilk,خض
+1,Fresh Dairy,ألبان طازجة,108,Flavored Laban,لبن بنكهات
+2,Cheese,أجبان,201,White Cheese,جبنة بيضاء
+2,Cheese,أجبان,202,Cheddar Cheese,جبنة شيدر
+2,Cheese,أجبان,203,Cream Cheese,جبنة كريمية
+2,Cheese,أجبان,204,Halloumi,جبنة حلومي
+2,Cheese,أجبان,205,Processed Cheese,جبنة مطبوخة
+2,Cheese,أجبان,206,Mozzarella,جبنة موزاريلا
+2,Cheese,أجبان,207,Slice Cheese,جبنة شرائح
+2,Cheese,أجبان,208,String Cheese,جبنة خيوط
+3,Juices & Drinks,عصائر ومشروبات,301,Fresh Juice,عصير طازج
+3,Juices & Drinks,عصائر ومشروبات,302,Nectar,نكتار
+3,Juices & Drinks,عصائر ومشروبات,303,Flavored Milk,حليب بنكهات
+3,Juices & Drinks,عصائر ومشروبات,304,Energy Drinks,مشروبات طاقة
+3,Juices & Drinks,عصائر ومشروبات,305,Drink Mixes,مشروبات بودرة
+3,Juices & Drinks,عصائر ومشروبات,306,Iced Tea,شاي مثلج
+3,Juices & Drinks,عصائر ومشروبات,307,Coconut Water,ماء جوز هند
+4,Soft Drinks,مشروبات غازية,401,Cola,كولا
+4,Soft Drinks,مشروبات غازية,402,Lemon Lime,ليمون
+4,Soft Drinks,مشروبات غازية,403,Orange Soda,برتقال غازي
+4,Soft Drinks,مشروبات غازية,404,Malt Beverage,شعير
+4,Soft Drinks,مشروبات غازية,405,Other Soda,غازيات أخرى
+5,Water,مياه,501,Still Water,مياه عادية
+5,Water,مياه,502,Sparkling Water,مياه فوارة
+5,Water,مياه,503,Zamzam Water,ماء زمزم
+5,Water,مياه,504,Flavored Water,مياه بنكهات
+6,Tea & Coffee,شاي وقهوة,601,Tea Bags,شاي أكياس
+6,Tea & Coffee,شاي وقهوة,602,Loose Tea,شاي سائب
+6,Tea & Coffee,شاي وقهوة,603,Instant Coffee,قهوة سريعة التحضير
+6,Tea & Coffee,شاي وقهوة,604,Arabic Coffee,قهوة عربية
+6,Tea & Coffee,شاي وقهوة,605,Ground Coffee,قهوة مطحونة
+6,Tea & Coffee,شاي وقهوة,606,Coffee Capsules,كبسولات قهوة
+6,Tea & Coffee,شاي وقهوة,607,Coffee Accessories,مستلزمات قهوة
+6,Tea & Coffee,شاي وقهوة,608,Herbal Tea,شاي أعشاب
+7,Bread & Bakery,خبز ومخبوزات,701,Arabic Bread,خبز عربي
+7,Bread & Bakery,خبز ومخبوزات,702,Sliced Bread,خبز شرائح
+7,Bread & Bakery,خبز ومخبوزات,703,Samoli Bread,خبز صامولي
+7,Bread & Bakery,خبز ومخبوزات,704,Croissants & Pastry,كرواسون ومعجنات
+7,Bread & Bakery,خبز ومخبوزات,705,Cakes & Muffins,كيك ومافن
+7,Bread & Bakery,خبز ومخبوزات,706,Rusks & Toast,شابورة وتوست
+7,Bread & Bakery,خبز ومخبوزات,707,Tortilla & Wraps,تورتيلا ولفائف
+8,Rice & Grains,أرز وحبوب,801,Basmati Rice,أرز بسمتي
+8,Rice & Grains,أرز وحبوب,802,Egyptian Rice,أرز مصري
+8,Rice & Grains,أرز وحبوب,803,Lentils & Beans,عدس وفول
+8,Rice & Grains,أرز وحبوب,804,Bulgur & Freekeh,برغل وفريكة
+8,Rice & Grains,أرز وحبوب,805,Oats & Cereals,شوفان وحبوب إفطار
+8,Rice & Grains,أرز وحبوب,806,Flour,طحين
+8,Rice & Grains,أرز وحبوب,807,Couscous,كسكس
+9,Cooking Oil & Ghee,زيوت وسمن,901,Sunflower Oil,زيت دوار الشمس
+9,Cooking Oil & Ghee,زيوت وسمن,902,Corn Oil,زيت ذرة
+9,Cooking Oil & Ghee,زيوت وسمن,903,Olive Oil,زيت زيتون
+9,Cooking Oil & Ghee,زيوت وسمن,904,Vegetable Ghee,سمن نباتي
+9,Cooking Oil & Ghee,زيوت وسمن,905,Butter,زبدة
+9,Cooking Oil & Ghee,زيوت وسمن,906,Coconut Oil,زيت جوز هند
+10,Spices & Seasonings,بهارات وتوابل,1001,Ground Spices,بهارات مطحونة
+10,Spices & Seasonings,بهارات وتوابل,1002,Whole Spices,بهارات حب
+10,Spices & Seasonings,بهارات وتوابل,1003,Herbs,أعشاب
+10,Spices & Seasonings,بهارات وتوابل,1004,Salt & Pepper,ملح وفلفل
+10,Spices & Seasonings,بهارات وتوابل,1005,Sauces & Condiments,صلصات وتوابل
+10,Spices & Seasonings,بهارات وتوابل,1006,Vinegar,خل
+10,Spices & Seasonings,بهارات وتوابل,1007,Bouillon & Stock,مرق وشوربات
+11,Canned Food,معلبات,1101,Canned Tomatoes,طماطم معلبة
+11,Canned Food,معلبات,1102,Canned Tuna,تونة معلبة
+11,Canned Food,معلبات,1103,Canned Beans,فول معلب
+11,Canned Food,معلبات,1104,Canned Vegetables,خضروات معلبة
+11,Canned Food,معلبات,1105,Hummus & Dips,حمص ومقبلات
+11,Canned Food,معلبات,1106,Canned Meat,لحوم معلبة
+11,Canned Food,معلبات,1107,Canned Fruit,فواكه معلبة
+12,Pasta & Noodles,معكرونة,1201,Spaghetti,سباغيتي
+12,Pasta & Noodles,معكرونة,1202,Macaroni & Penne,معكرونة وبيني
+12,Pasta & Noodles,معكرونة,1203,Instant Noodles,نودلز سريعة التحضير
+12,Pasta & Noodles,معكرونة,1204,Vermicelli,شعيرية
+12,Pasta & Noodles,معكرونة,1205,Lasagna Sheets,رقائق لازانيا
+12,Pasta & Noodles,معكرونة,1206,Couscous & Quinoa,كسكس وكينوا
+13,Snacks & Chips,سناكات ورقائق,1301,Potato Chips,شيبس بطاطس
+13,Snacks & Chips,سناكات ورقائق,1302,Corn Chips,شيبس ذرة
+13,Snacks & Chips,سناكات ورقائق,1303,Nuts & Seeds,مكسرات وبذور
+13,Snacks & Chips,سناكات ورقائق,1304,Biscuits,بسكويت
+13,Snacks & Chips,سناكات ورقائق,1305,Cookies,كوكيز
+13,Snacks & Chips,سناكات ورقائق,1306,Crackers,كراكرز
+13,Snacks & Chips,سناكات ورقائق,1307,Popcorn,فشار
+13,Snacks & Chips,سناكات ورقائق,1308,Protein Bars,ألواح بروتين
+14,Confectionery,حلويات,1401,Chocolate Bars,ألواح شوكولاتة
+14,Confectionery,حلويات,1402,Chocolate Boxes,علب شوكولاتة
+14,Confectionery,حلويات,1403,Gummy & Candy,حلوى وجيلي
+14,Confectionery,حلويات,1404,Dates,تمور
+14,Confectionery,حلويات,1405,Turkish Delight,راحة تركية
+14,Confectionery,حلويات,1406,Chewing Gum,علكة
+14,Confectionery,حلويات,1407,Halwa & Sweets,حلوى وسكاكر
+14,Confectionery,حلويات,1408,Chocolate Spread,شوكولاتة دهن
+15,Frozen Food,أغذية مجمدة,1501,Frozen Chicken,دجاج مجمد
+15,Frozen Food,أغذية مجمدة,1502,Frozen Vegetables,خضروات مجمدة
+15,Frozen Food,أغذية مجمدة,1503,Frozen French Fries,بطاطس مجمدة
+15,Frozen Food,أغذية مجمدة,1504,Frozen Pastries,معجنات مجمدة
+15,Frozen Food,أغذية مجمدة,1505,Ice Cream,آيس كريم
+15,Frozen Food,أغذية مجمدة,1506,Frozen Fish,سمك مجمد
+15,Frozen Food,أغذية مجمدة,1507,Frozen Meat,لحوم مجمدة
+15,Frozen Food,أغذية مجمدة,1508,Frozen Pizza,بيتزا مجمدة
+16,Fresh Meat & Poultry,لحوم ودواجن طازجة,1601,Fresh Chicken,دجاج طازج
+16,Fresh Meat & Poultry,لحوم ودواجن طازجة,1602,Lamb,لحم غنم
+16,Fresh Meat & Poultry,لحوم ودواجن طازجة,1603,Beef,لحم بقري
+16,Fresh Meat & Poultry,لحوم ودواجن طازجة,1604,Minced Meat,لحم مفروم
+16,Fresh Meat & Poultry,لحوم ودواجن طازجة,1605,Deli Meat,لحوم باردة
+17,Eggs,بيض,1701,Regular Eggs,بيض عادي
+17,Eggs,بيض,1702,Organic Eggs,بيض عضوي
+17,Eggs,بيض,1703,Quail Eggs,بيض سمان
+18,Baby Products,منتجات أطفال,1801,Diapers,حفاضات
+18,Baby Products,منتجات أطفال,1802,Baby Formula,حليب أطفال
+18,Baby Products,منتجات أطفال,1803,Baby Food,أغذية أطفال
+18,Baby Products,منتجات أطفال,1804,Baby Wipes,مناديل أطفال
+18,Baby Products,منتجات أطفال,1805,Baby Care,عناية أطفال
+18,Baby Products,منتجات أطفال,1806,Baby Accessories,إكسسوارات أطفال
+19,Personal Care,عناية شخصية,1901,Shampoo,شامبو
+19,Personal Care,عناية شخصية,1902,Body Wash & Soap,غسول جسم وصابون
+19,Personal Care,عناية شخصية,1903,Toothpaste & Oral,معجون أسنان وعناية فم
+19,Personal Care,عناية شخصية,1904,Deodorant,مزيل عرق
+19,Personal Care,عناية شخصية,1905,Skin Care,عناية بالبشرة
+19,Personal Care,عناية شخصية,1906,Hair Care,عناية بالشعر
+19,Personal Care,عناية شخصية,1907,Razors & Shaving,حلاقة
+19,Personal Care,عناية شخصية,1908,Feminine Care,عناية نسائية
+19,Personal Care,عناية شخصية,1909,Hand & Foot Care,عناية يدين وقدمين
+20,Cleaning & Household,تنظيف ومنزلية,2001,Laundry Detergent,منظف غسيل
+20,Cleaning & Household,تنظيف ومنزلية,2002,Dishwashing,سائل جلي
+20,Cleaning & Household,تنظيف ومنزلية,2003,Floor & Surface Cleaner,منظف أرضيات
+20,Cleaning & Household,تنظيف ومنزلية,2004,Bleach & Disinfectant,مبيض ومعقم
+20,Cleaning & Household,تنظيف ومنزلية,2005,Air Freshener,معطر جو
+20,Cleaning & Household,تنظيف ومنزلية,2006,Cleaning Tools,أدوات تنظيف
+20,Cleaning & Household,تنظيف ومنزلية,2007,Insecticides,مبيدات حشرية
+20,Cleaning & Household,تنظيف ومنزلية,2008,Fabric Care,عناية أقمشة
+21,Paper Products,منتجات ورقية,2101,Facial Tissue,مناديل وجه
+21,Paper Products,منتجات ورقية,2102,Toilet Paper,مناديل حمام
+21,Paper Products,منتجات ورقية,2103,Kitchen Rolls,مناديل مطبخ
+21,Paper Products,منتجات ورقية,2104,Napkins,مناديل سفرة
+21,Paper Products,منتجات ورقية,2105,Wet Wipes,مناديل مبللة
+22,Fresh Produce,فواكه وخضروات,2201,Fresh Vegetables,خضروات طازجة
+22,Fresh Produce,فواكه وخضروات,2202,Fresh Fruits,فواكه طازجة
+22,Fresh Produce,فواكه وخضروات,2203,Fresh Herbs,أعشاب طازجة
+22,Fresh Produce,فواكه وخضروات,2204,Fresh Dates,تمور طازجة
+22,Fresh Produce,فواكه وخضروات,2205,Salad Mixes,خلطات سلطة
+22,Fresh Produce,فواكه وخضروات,2206,Dried Fruits,فواكه مجففة
+23,Health & Wellness,صحة وعافية,2301,Vitamins & Supplements,فيتامينات ومكملات
+23,Health & Wellness,صحة وعافية,2302,Pain Relief,مسكنات
+23,Health & Wellness,صحة وعافية,2303,First Aid,إسعافات أولية
+23,Health & Wellness,صحة وعافية,2304,Honey & Natural,عسل وطبيعي
+23,Health & Wellness,صحة وعافية,2305,Hand Sanitizer,معقم يدين
+23,Health & Wellness,صحة وعافية,2306,Face Masks,كمامات
+23,Health & Wellness,صحة وعافية,2307,Protein & Fitness,بروتين ولياقة
+24,Stationery,قرطاسية,2401,Notebooks & Pads,دفاتر
+24,Stationery,قرطاسية,2402,Pens & Pencils,أقلام
+24,Stationery,قرطاسية,2403,School Supplies,مستلزمات مدرسية
+24,Stationery,قرطاسية,2404,Office Supplies,مستلزمات مكتبية
+24,Stationery,قرطاسية,2405,Art Supplies,مستلزمات فنية
+25,Electronics & Accessories,إلكترونيات ولوازم,2501,Phone Accessories,إكسسوارات جوال
+25,Electronics & Accessories,إلكترونيات ولوازم,2502,Batteries,بطاريات
+25,Electronics & Accessories,إلكترونيات ولوازم,2503,Cables & Chargers,كيبلات وشواحن
+25,Electronics & Accessories,إلكترونيات ولوازم,2504,Audio,سماعات
+25,Electronics & Accessories,إلكترونيات ولوازم,2505,Storage & Memory,ذاكرة وتخزين
+25,Electronics & Accessories,إلكترونيات ولوازم,2506,Smart Home,منزل ذكي
+26,Tobacco,تبغ,2601,Cigarettes,سجائر
+26,Tobacco,تبغ,2602,Smoking Accessories,مستلزمات تدخين
+27,Home & Kitchen,منزل ومطبخ,2701,Disposable Plates & Cups,أطباق وأكواب
+27,Home & Kitchen,منزل ومطبخ,2702,Aluminum Foil & Wrap,قصدير ولفائف
+27,Home & Kitchen,منزل ومطبخ,2703,Storage & Bags,تخزين وأكياس
+27,Home & Kitchen,منزل ومطبخ,2704,Kitchen Utensils,أدوات مطبخ
+27,Home & Kitchen,منزل ومطبخ,2705,Candles & Decor,شموع وديكور
+27,Home & Kitchen,منزل ومطبخ,2706,Trash Cans & Bins,سلال قمامة
+28,Perfumes & Incense,عطور وبخور,2801,Oud & Bukhoor,عود وبخور
+28,Perfumes & Incense,عطور وبخور,2802,Perfume Oil,دهن عود
+28,Perfumes & Incense,عطور وبخور,2803,Room Freshener,معطر غرف
+28,Perfumes & Incense,عطور وبخور,2804,Incense Sticks,أعواد بخور
+28,Perfumes & Incense,عطور وبخور,2805,Body Mist,بخاخ جسم
+29,Ready Meals & Deli,وجبات جاهزة وديلي,2901,Sandwiches,ساندويتشات
+29,Ready Meals & Deli,وجبات جاهزة وديلي,2902,Salads,سلطات
+29,Ready Meals & Deli,وجبات جاهزة وديلي,2903,Hot Meals,وجبات ساخنة
+29,Ready Meals & Deli,وجبات جاهزة وديلي,2904,Cold Cuts,لحوم باردة
+29,Ready Meals & Deli,وجبات جاهزة وديلي,2905,Sushi & Asian,سوشي وآسيوي
+30,Frozen Desserts & Bakery,حلويات ومخبوزات مجمدة,3001,Frozen Cakes,كيك مجمد
+30,Frozen Desserts & Bakery,حلويات ومخبوزات مجمدة,3002,Frozen Dough,عجين مجمد
+30,Frozen Desserts & Bakery,حلويات ومخبوزات مجمدة,3003,Frozen Waffles & Pancakes,وافل وبان كيك مجمد
+30,Frozen Desserts & Bakery,حلويات ومخبوزات مجمدة,3004,Frozen Pastry Sheets,رقائق عجين مجمدة
+31,Organic & Health Food,أغذية عضوية وصحية,3101,Organic Grains,حبوب عضوية
+31,Organic & Health Food,أغذية عضوية وصحية,3102,Organic Dairy,ألبان عضوية
+31,Organic & Health Food,أغذية عضوية وصحية,3103,Gluten Free,خالي من الغلوتين
+31,Organic & Health Food,أغذية عضوية وصحية,3104,Sugar Free,خالي من السكر
+31,Organic & Health Food,أغذية عضوية وصحية,3105,Superfoods,أغذية خارقة
+32,Pet Food & Supplies,أغذية وأدوات حيوانات,3201,Cat Food,طعام قطط
+32,Pet Food & Supplies,أغذية وأدوات حيوانات,3202,Dog Food,طعام كلاب
+32,Pet Food & Supplies,أغذية وأدوات حيوانات,3203,Pet Treats,مكافآت حيوانات
+32,Pet Food & Supplies,أغذية وأدوات حيوانات,3204,Cat Litter,رمل قطط
+32,Pet Food & Supplies,أغذية وأدوات حيوانات,3205,Pet Accessories,إكسسوارات حيوانات
+33,Cosmetics & Beauty,مستحضرات تجميل,3301,Makeup,مكياج
+33,Cosmetics & Beauty,مستحضرات تجميل,3302,Skincare Serums,سيروم بشرة
+33,Cosmetics & Beauty,مستحضرات تجميل,3303,Lip Care,عناية شفاه
+33,Cosmetics & Beauty,مستحضرات تجميل,3304,Nail Care,عناية أظافر
+33,Cosmetics & Beauty,مستحضرات تجميل,3305,Face Masks Beauty,أقنعة وجه تجميلية
+34,Fragrances,عطور شخصية,3401,Men Perfume,عطور رجالية
+34,Fragrances,عطور شخصية,3402,Women Perfume,عطور نسائية
+34,Fragrances,عطور شخصية,3403,Unisex Fragrances,عطور للجنسين
+34,Fragrances,عطور شخصية,3404,Travel Size Perfume,عطور سفر
+34,Fragrances,عطور شخصية,3405,Gift Sets,أطقم هدايا
+35,Sports & Fitness,رياضة ولياقة,3501,Protein Supplements,مكملات بروتين
+35,Sports & Fitness,رياضة ولياقة,3502,Sports Drinks,مشروبات رياضية
+35,Sports & Fitness,رياضة ولياقة,3503,Fitness Accessories,إكسسوارات لياقة
+35,Sports & Fitness,رياضة ولياقة,3504,Yoga & Exercise,يوغا وتمارين
+35,Sports & Fitness,رياضة ولياقة,3505,Sports Wear,ملابس رياضية
+36,Automotive & Car Care,سيارات وعناية,3601,Car Air Freshener,معطر سيارة
+36,Automotive & Car Care,سيارات وعناية,3602,Car Cleaning,تنظيف سيارات
+36,Automotive & Car Care,سيارات وعناية,3603,Automotive Fluids,سوائل سيارات
+36,Automotive & Car Care,سيارات وعناية,3604,Car Accessories,إكسسوارات سيارات
+36,Automotive & Car Care,سيارات وعناية,3605,Emergency Kit,طقم طوارئ
+37,Laundry & Ironing,غسيل وكي,3701,Stain Removers,مزيلات بقع
+37,Laundry & Ironing,غسيل وكي,3702,Fabric Softener Sheets,أوراق منعم أقمشة
+37,Laundry & Ironing,غسيل وكي,3703,Ironing Spray,بخاخ كي
+37,Laundry & Ironing,غسيل وكي,3704,Clothes Hangers,علاقات ملابس
+37,Laundry & Ironing,غسيل وكي,3705,Laundry Bags,أكياس غسيل
+38,Kitchen Essentials,مستلزمات مطبخ أساسية,3801,Cooking Pots & Pans,قدور ومقالي
+38,Kitchen Essentials,مستلزمات مطبخ أساسية,3802,Kitchen Knives,سكاكين مطبخ
+38,Kitchen Essentials,مستلزمات مطبخ أساسية,3803,Measuring Tools,أدوات قياس
+38,Kitchen Essentials,مستلزمات مطبخ أساسية,3804,Baking Supplies,مستلزمات خبز
+38,Kitchen Essentials,مستلزمات مطبخ أساسية,3805,Food Storage,حفظ طعام
+39,Dessert & Baking,حلويات وخبز,3901,Cake Mixes,خلطات كيك
+39,Dessert & Baking,حلويات وخبز,3902,Baking Chocolate,شوكولاتة خبز
+39,Dessert & Baking,حلويات وخبز,3903,Gelatin & Custard,جيلاتين وكسترد
+39,Dessert & Baking,حلويات وخبز,3904,Decorating Supplies,مستلزمات تزيين
+39,Dessert & Baking,حلويات وخبز,3905,Whipped Cream,كريمة خفق
+40,Condiments & Pickles,مقبلات ومخللات,4001,Pickles,مخللات
+40,Condiments & Pickles,مقبلات ومخللات,4002,Olives,زيتون
+40,Condiments & Pickles,مقبلات ومخللات,4003,Table Sauces,صلصات مائدة
+40,Condiments & Pickles,مقبلات ومخللات,4004,Mayonnaise,مايونيز
+40,Condiments & Pickles,مقبلات ومخللات,4005,Jam & Preserves,مربى ومحفوظات
+41,Nuts & Dried Fruits,مكسرات وفواكه مجففة,4101,Roasted Nuts,مكسرات محمصة
+41,Nuts & Dried Fruits,مكسرات وفواكه مجففة,4102,Raw Nuts,مكسرات نيئة
+41,Nuts & Dried Fruits,مكسرات وفواكه مجففة,4103,Mixed Nuts,مكسرات مشكلة
+41,Nuts & Dried Fruits,مكسرات وفواكه مجففة,4104,Dried Fruits,فواكه مجففة
+41,Nuts & Dried Fruits,مكسرات وفواكه مجففة,4105,Seeds,بذور
+42,Fresh Fish & Seafood,أسماك ومأكولات بحرية,4201,Fresh Fish,سمك طازج
+42,Fresh Fish & Seafood,أسماك ومأكولات بحرية,4202,Fresh Shrimp,روبيان طازج
+42,Fresh Fish & Seafood,أسماك ومأكولات بحرية,4203,Smoked Fish,سمك مدخن
+42,Fresh Fish & Seafood,أسماك ومأكولات بحرية,4204,Marinated Fish,سمك متبل
+42,Fresh Fish & Seafood,أسماك ومأكولات بحرية,4205,Fresh Calamari,كاليماري طازج
+43,Deli & Charcuterie,لحوم باردة ومقطعات,4301,Turkey Breast,صدر ديك رومي
+43,Deli & Charcuterie,لحوم باردة ومقطعات,4302,Chicken Mortadella,مرتديلا دجاج
+43,Deli & Charcuterie,لحوم باردة ومقطعات,4303,Beef Pastrami,بسطرمة بقري
+43,Deli & Charcuterie,لحوم باردة ومقطعات,4304,Smoked Meats,لحوم مدخنة
+43,Deli & Charcuterie,لحوم باردة ومقطعات,4305,Meat Spreads,دهن لحوم
+44,Spread & Breakfast,دهن وإفطار,4401,Peanut Butter,زبدة فول سوداني
+44,Spread & Breakfast,دهن وإفطار,4402,Chocolate Spread,شوكولاتة دهن إفطار
+44,Spread & Breakfast,دهن وإفطار,4403,Honey Spread,عسل دهن
+44,Spread & Breakfast,دهن وإفطار,4404,Jam & Marmalade,مربى ومرملاد
+44,Spread & Breakfast,دهن وإفطار,4405,Cream Cheese Spread,جبنة كريمية دهن إفطار
+45,Sugar & Sweeteners,سكر ومحليات,4501,White Sugar,سكر أبيض
+45,Sugar & Sweeteners,سكر ومحليات,4502,Brown Sugar,سكر بني
+45,Sugar & Sweeteners,سكر ومحليات,4503,Artificial Sweeteners,محليات صناعية
+45,Sugar & Sweeteners,سكر ومحليات,4504,Stevia,ستيفيا
+45,Sugar & Sweeteners,سكر ومحليات,4505,Syrup,شراب
+46,Disposable & Party,أدوات حفلات ومستهلكة,4601,Party Plates,أطباق حفلات
+46,Disposable & Party,أدوات حفلات ومستهلكة,4602,Party Cups,أكواب حفلات
+46,Disposable & Party,أدوات حفلات ومستهلكة,4603,Balloons,بالونات
+46,Disposable & Party,أدوات حفلات ومستهلكة,4604,Gift Wrap,تغليف هدايا
+46,Disposable & Party,أدوات حفلات ومستهلكة,4605,Birthday Supplies,مستلزمات أعياد ميلاد
+47,Toys & Games,ألعاب,4701,Building Blocks,مكعبات بناء
+47,Toys & Games,ألعاب,4702,Board Games,ألعاب لوحية
+47,Toys & Games,ألعاب,4703,Action Figures,شخصيات حركية
+47,Toys & Games,ألعاب,4704,Dolls,دمى
+47,Toys & Games,ألعاب,4705,Educational Toys,ألعاب تعليمية
+48,Travel & Luggage,سفر وحقائب,4801,Travel Accessories,إكسسوارات سفر
+48,Travel & Luggage,سفر وحقائب,4802,Neck Pillows,وسائد رقبة
+48,Travel & Luggage,سفر وحقائب,4803,Travel Toiletries,أدوات نظافة سفر
+48,Travel & Luggage,سفر وحقائب,4804,Luggage Tags,بطاقات حقائب
+48,Travel & Luggage,سفر وحقائب,4805,Eye Masks & Comfort,أقنعة عين وراحة
+49,Garden & Outdoor,حديقة وخارجية,4901,Plant Pots,أواني زراعة
+49,Garden & Outdoor,حديقة وخارجية,4902,Seeds & Bulbs,بذور وشتلات
+49,Garden & Outdoor,حديقة وخارجية,4903,Garden Tools,أدوات حديقة
+49,Garden & Outdoor,حديقة وخارجية,4904,BBQ Supplies,مستلزمات شواء
+49,Garden & Outdoor,حديقة وخارجية,4905,Outdoor Furniture,أثاث خارجي
+50,Gift Cards & Prepaid,بطاقات هدايا ومسبقة الدفع,5001,Telecom Cards,بطاقات اتصالات
+50,Gift Cards & Prepaid,بطاقات هدايا ومسبقة الدفع,5002,Gaming Cards,بطاقات ألعاب
+50,Gift Cards & Prepaid,بطاقات هدايا ومسبقة الدفع,5003,Gift Vouchers,قسائم هدايا
+50,Gift Cards & Prepaid,بطاقات هدايا ومسبقة الدفع,5004,App Store Cards,بطاقات متاجر تطبيقات
+50,Gift Cards & Prepaid,بطاقات هدايا ومسبقة الدفع,5005,Store Credit,رصيد متجر
+51,Religious & Seasonal,منتجات دينية وموسمية,5101,Prayer Rugs,سجادات صلاة
+51,Religious & Seasonal,منتجات دينية وموسمية,5102,Tasbeeh,مسابح
+51,Religious & Seasonal,منتجات دينية وموسمية,5103,Zamzam Bottles,عبوات زمزم
+51,Religious & Seasonal,منتجات دينية وموسمية,5104,Hajj & Umrah Kits,أطقم حج وعمرة
+51,Religious & Seasonal,منتجات دينية وموسمية,5105,Ramadan Decorations,زينة رمضان
+52,Safety & Emergency,سلامة وطوارئ,5201,Fire Extinguishers,طفايات حريق
+52,Safety & Emergency,سلامة وطوارئ,5202,Smoke Detectors,كواشف دخان
+52,Safety & Emergency,سلامة وطوارئ,5203,Safety Goggles,نظارات سلامة
+52,Safety & Emergency,سلامة وطوارئ,5204,First Aid Kits,أطقم إسعافات أولية
+52,Safety & Emergency,سلامة وطوارئ,5205,Flashlights,كشافات

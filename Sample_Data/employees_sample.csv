@@ -1,0 +1,26 @@
+employee_id,name,role,hire_date,leave_date,shift
+EMP-001,Ali Al-Shehri,Cashier,2023-10-01,,evening
+EMP-002,Hamad Al-Rashidi,Cashier,2022-04-01,,full
+EMP-003,Ali Al-Enezi,Cashier,2021-09-01,,morning
+EMP-004,Ibrahim Al-Mutairi,Cashier,2022-12-01,,evening
+EMP-005,Abdullah Al-Harbi,Cashier,2023-12-01,,full
+EMP-006,Khalid Al-Bishi,Cashier,2019-07-01,,morning
+EMP-007,Sultan Al-Anazi,Cashier,2021-02-01,,evening
+EMP-008,Khalid Al-Subaie,Cashier,2021-06-01,,full
+EMP-009,Ibrahim Al-Subaie,Cashier,2021-07-01,,morning
+EMP-010,Ibrahim Al-Anazi,Cashier,2019-04-01,2020-01-28,evening
+EMP-011,Faisal Al-Faifi,Cashier,2023-07-01,,full
+EMP-012,Faisal Al-Khaldi,Cashier,2019-04-01,,morning
+EMP-013,Sultan Al-Zahrani,Cashier,2019-06-01,,evening
+EMP-014,Khalid Al-Rashidi,Cashier,2021-10-01,,full
+EMP-015,Yousef Al-Shehri,Cashier,2023-12-01,,morning
+EMP-016,Ibrahim Al-Faifi,Cashier,2023-02-01,2024-01-15,evening
+EMP-017,Dalal Al-Malki,Cashier,2020-04-01,2022-04-28,full
+EMP-018,Reem Al-Yami,Cashier,2022-07-01,,morning
+EMP-019,Lama Al-Harbi,Cashier,2018-05-01,,evening
+EMP-020,Fatima Al-Faifi,Cashier,2023-12-01,,full
+EMP-021,Sara Al-Yami,Supervisor,2019-04-01,,morning
+EMP-022,Fatima Al-Thubaiti,Supervisor,2019-06-01,,evening
+EMP-023,Noura Al-Faifi,Supervisor,2023-09-01,,full
+EMP-024,Sara Al-Dossari,Store Manager,2019-01-01,,morning
+EMP-025,Huda Al-Khaldi,Store Manager,2018-09-01,,evening

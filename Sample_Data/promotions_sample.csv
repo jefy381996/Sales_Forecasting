@@ -1,0 +1,85 @@
+promo_id,name_en,name_ar,start_date,end_date,discount_pct,affected_categories,type
+PROMO-0001,Ramadan Kareem Offers 2020,عروض رمضان كريم 2020,2020-04-24,2020-05-23,15,"Fresh Dairy,Juices & Drinks,Confectionery,Rice & Grains,Cooking Oil & Ghee,Spices & Seasonings",SEASONAL
+PROMO-0002,Vimto Ramadan Special 2020,فيمتو رمضان 2020,2020-04-17,2020-05-23,20,Juices & Drinks,PRODUCT_SPECIFIC
+PROMO-0003,National Day Celebration 2020,احتفالات اليوم الوطني 2020,2020-09-20,2020-09-24,23,"Snacks & Chips,Soft Drinks,Confectionery,Perfumes & Incense",NATIONAL_EVENT
+PROMO-0004,White Friday Mega Sale 2020,تخفيضات الجمعة البيضاء 2020,2020-11-22,2020-11-30,30,"Electronics & Accessories,Personal Care,Cleaning & Household,Home & Kitchen",COMMERCIAL
+PROMO-0005,Back to School 2020,العودة للمدارس 2020,2020-08-15,2020-09-10,25,Stationery,SEASONAL
+PROMO-0006,Summer Cool Down 2020,تبريد الصيف 2020,2020-06-01,2020-08-31,10,"Water,Soft Drinks,Juices & Drinks,Frozen Food",SEASONAL
+PROMO-0007,Year End Clearance 2020,تصفيات نهاية السنة 2020,2020-12-20,2020-12-31,20,"Cleaning & Household,Personal Care,Home & Kitchen,Snacks & Chips",CLEARANCE
+PROMO-0008,Stay Safe Bundle,حزمة السلامة,2020-03-20,2020-06-30,15,"Health & Wellness,Cleaning & Household",SPECIAL
+PROMO-0009,Stock Up Before VAT Increase,تخزين قبل زيادة الضريبة,2020-06-15,2020-06-30,5,"Rice & Grains,Cooking Oil & Ghee,Canned Food,Cleaning & Household",SPECIAL
+PROMO-0010,Hajj & Umrah Essentials 2020,مستلزمات الحج والعمرة 2020,2020-07-17,2020-07-30,20,"Religious & Seasonal,Travel & Luggage,Personal Care,Health & Wellness",SEASONAL
+PROMO-0011,Eid Al-Adha Feast Deals 2020,عروض وليمة عيد الأضحى 2020,2020-07-26,2020-08-03,15,"Fresh Meat & Poultry,Spices & Seasonings,Rice & Grains,Cooking Oil & Ghee,Garden & Outdoor",SEASONAL
+PROMO-0012,BBQ Summer Festival 2020,مهرجان الشواء الصيفي 2020,2020-07-01,2020-08-15,12,"Fresh Meat & Poultry,Garden & Outdoor,Condiments & Pickles,Soft Drinks,Fresh Fish & Seafood",SEASONAL
+PROMO-0013,Ramadan Kareem Offers 2021,عروض رمضان كريم 2021,2021-04-13,2021-05-12,15,"Fresh Dairy,Juices & Drinks,Confectionery,Rice & Grains,Cooking Oil & Ghee,Spices & Seasonings",SEASONAL
+PROMO-0014,Vimto Ramadan Special 2021,فيمتو رمضان 2021,2021-04-06,2021-05-12,20,Juices & Drinks,PRODUCT_SPECIFIC
+PROMO-0015,National Day Celebration 2021,احتفالات اليوم الوطني 2021,2021-09-20,2021-09-24,23,"Snacks & Chips,Soft Drinks,Confectionery,Perfumes & Incense",NATIONAL_EVENT
+PROMO-0016,White Friday Mega Sale 2021,تخفيضات الجمعة البيضاء 2021,2021-11-22,2021-11-30,30,"Electronics & Accessories,Personal Care,Cleaning & Household,Home & Kitchen",COMMERCIAL
+PROMO-0017,Back to School 2021,العودة للمدارس 2021,2021-08-15,2021-09-10,25,Stationery,SEASONAL
+PROMO-0018,Summer Cool Down 2021,تبريد الصيف 2021,2021-06-01,2021-08-31,10,"Water,Soft Drinks,Juices & Drinks,Frozen Food",SEASONAL
+PROMO-0019,Year End Clearance 2021,تصفيات نهاية السنة 2021,2021-12-20,2021-12-31,20,"Cleaning & Household,Personal Care,Home & Kitchen,Snacks & Chips",CLEARANCE
+PROMO-0020,Hajj & Umrah Essentials 2021,مستلزمات الحج والعمرة 2021,2021-07-06,2021-07-19,20,"Religious & Seasonal,Travel & Luggage,Personal Care,Health & Wellness",SEASONAL
+PROMO-0021,Eid Al-Adha Feast Deals 2021,عروض وليمة عيد الأضحى 2021,2021-07-15,2021-07-23,15,"Fresh Meat & Poultry,Spices & Seasonings,Rice & Grains,Cooking Oil & Ghee,Garden & Outdoor",SEASONAL
+PROMO-0022,BBQ Summer Festival 2021,مهرجان الشواء الصيفي 2021,2021-07-01,2021-08-15,12,"Fresh Meat & Poultry,Garden & Outdoor,Condiments & Pickles,Soft Drinks,Fresh Fish & Seafood",SEASONAL
+PROMO-0023,Beauty & Wellness Week 2021,أسبوع الجمال والعناية 2021,2021-10-10,2021-10-20,25,"Cosmetics & Beauty,Fragrances,Personal Care,Perfumes & Incense",COMMERCIAL
+PROMO-0024,Riyadh Season Snack Fest 2021,مهرجان وجبات موسم الرياض 2021,2021-10-20,2021-12-15,10,"Snacks & Chips,Confectionery,Soft Drinks,Disposable & Party,Toys & Games",SEASONAL
+PROMO-0025,Ramadan Kareem Offers 2022,عروض رمضان كريم 2022,2022-04-02,2022-05-01,15,"Fresh Dairy,Juices & Drinks,Confectionery,Rice & Grains,Cooking Oil & Ghee,Spices & Seasonings",SEASONAL
+PROMO-0026,Vimto Ramadan Special 2022,فيمتو رمضان 2022,2022-03-26,2022-05-01,20,Juices & Drinks,PRODUCT_SPECIFIC
+PROMO-0027,National Day Celebration 2022,احتفالات اليوم الوطني 2022,2022-09-20,2022-09-24,23,"Snacks & Chips,Soft Drinks,Confectionery,Perfumes & Incense",NATIONAL_EVENT
+PROMO-0028,Founding Day Offers 2022,عروض يوم التأسيس 2022,2022-02-20,2022-02-23,22,"Confectionery,Perfumes & Incense,Fresh Produce",NATIONAL_EVENT
+PROMO-0029,White Friday Mega Sale 2022,تخفيضات الجمعة البيضاء 2022,2022-11-22,2022-11-30,30,"Electronics & Accessories,Personal Care,Cleaning & Household,Home & Kitchen",COMMERCIAL
+PROMO-0030,Back to School 2022,العودة للمدارس 2022,2022-08-15,2022-09-10,25,Stationery,SEASONAL
+PROMO-0031,Summer Cool Down 2022,تبريد الصيف 2022,2022-06-01,2022-08-31,10,"Water,Soft Drinks,Juices & Drinks,Frozen Food",SEASONAL
+PROMO-0032,Year End Clearance 2022,تصفيات نهاية السنة 2022,2022-12-20,2022-12-31,20,"Cleaning & Household,Personal Care,Home & Kitchen,Snacks & Chips",CLEARANCE
+PROMO-0033,Hajj & Umrah Essentials 2022,مستلزمات الحج والعمرة 2022,2022-06-25,2022-07-08,20,"Religious & Seasonal,Travel & Luggage,Personal Care,Health & Wellness",SEASONAL
+PROMO-0034,Eid Al-Adha Feast Deals 2022,عروض وليمة عيد الأضحى 2022,2022-07-04,2022-07-12,15,"Fresh Meat & Poultry,Spices & Seasonings,Rice & Grains,Cooking Oil & Ghee,Garden & Outdoor",SEASONAL
+PROMO-0035,BBQ Summer Festival 2022,مهرجان الشواء الصيفي 2022,2022-07-01,2022-08-15,12,"Fresh Meat & Poultry,Garden & Outdoor,Condiments & Pickles,Soft Drinks,Fresh Fish & Seafood",SEASONAL
+PROMO-0036,Pet Care Week 2022,أسبوع العناية بالحيوانات 2022,2022-03-01,2022-03-07,18,Pet Food & Supplies,COMMERCIAL
+PROMO-0037,Beauty & Wellness Week 2022,أسبوع الجمال والعناية 2022,2022-10-10,2022-10-20,25,"Cosmetics & Beauty,Fragrances,Personal Care,Perfumes & Incense",COMMERCIAL
+PROMO-0038,Riyadh Season Snack Fest 2022,مهرجان وجبات موسم الرياض 2022,2022-10-20,2022-12-15,10,"Snacks & Chips,Confectionery,Soft Drinks,Disposable & Party,Toys & Games",SEASONAL
+PROMO-0039,Healthy Ramadan 2022,رمضان صحي 2022,2022-04-02,2022-05-01,15,"Organic & Health Food,Nuts & Dried Fruits,Health & Wellness",SEASONAL
+PROMO-0040,Ramadan Kareem Offers 2023,عروض رمضان كريم 2023,2023-03-23,2023-04-20,15,"Fresh Dairy,Juices & Drinks,Confectionery,Rice & Grains,Cooking Oil & Ghee,Spices & Seasonings",SEASONAL
+PROMO-0041,Vimto Ramadan Special 2023,فيمتو رمضان 2023,2023-03-16,2023-04-20,20,Juices & Drinks,PRODUCT_SPECIFIC
+PROMO-0042,National Day Celebration 2023,احتفالات اليوم الوطني 2023,2023-09-20,2023-09-24,23,"Snacks & Chips,Soft Drinks,Confectionery,Perfumes & Incense",NATIONAL_EVENT
+PROMO-0043,Founding Day Offers 2023,عروض يوم التأسيس 2023,2023-02-20,2023-02-23,22,"Confectionery,Perfumes & Incense,Fresh Produce",NATIONAL_EVENT
+PROMO-0044,White Friday Mega Sale 2023,تخفيضات الجمعة البيضاء 2023,2023-11-22,2023-11-30,30,"Electronics & Accessories,Personal Care,Cleaning & Household,Home & Kitchen",COMMERCIAL
+PROMO-0045,Back to School 2023,العودة للمدارس 2023,2023-08-15,2023-09-10,25,Stationery,SEASONAL
+PROMO-0046,Summer Cool Down 2023,تبريد الصيف 2023,2023-06-01,2023-08-31,10,"Water,Soft Drinks,Juices & Drinks,Frozen Food",SEASONAL
+PROMO-0047,Year End Clearance 2023,تصفيات نهاية السنة 2023,2023-12-20,2023-12-31,20,"Cleaning & Household,Personal Care,Home & Kitchen,Snacks & Chips",CLEARANCE
+PROMO-0048,Hajj & Umrah Essentials 2023,مستلزمات الحج والعمرة 2023,2023-06-14,2023-06-27,20,"Religious & Seasonal,Travel & Luggage,Personal Care,Health & Wellness",SEASONAL
+PROMO-0049,Eid Al-Adha Feast Deals 2023,عروض وليمة عيد الأضحى 2023,2023-06-23,2023-07-01,15,"Fresh Meat & Poultry,Spices & Seasonings,Rice & Grains,Cooking Oil & Ghee,Garden & Outdoor",SEASONAL
+PROMO-0050,BBQ Summer Festival 2023,مهرجان الشواء الصيفي 2023,2023-07-01,2023-08-15,12,"Fresh Meat & Poultry,Garden & Outdoor,Condiments & Pickles,Soft Drinks,Fresh Fish & Seafood",SEASONAL
+PROMO-0051,Pet Care Week 2023,أسبوع العناية بالحيوانات 2023,2023-03-01,2023-03-07,18,Pet Food & Supplies,COMMERCIAL
+PROMO-0052,Beauty & Wellness Week 2023,أسبوع الجمال والعناية 2023,2023-10-10,2023-10-20,25,"Cosmetics & Beauty,Fragrances,Personal Care,Perfumes & Incense",COMMERCIAL
+PROMO-0053,Riyadh Season Snack Fest 2023,مهرجان وجبات موسم الرياض 2023,2023-10-20,2023-12-15,10,"Snacks & Chips,Confectionery,Soft Drinks,Disposable & Party,Toys & Games",SEASONAL
+PROMO-0054,Healthy Ramadan 2023,رمضان صحي 2023,2023-03-23,2023-04-20,15,"Organic & Health Food,Nuts & Dried Fruits,Health & Wellness",SEASONAL
+PROMO-0055,Ramadan Kareem Offers 2024,عروض رمضان كريم 2024,2024-03-11,2024-04-09,15,"Fresh Dairy,Juices & Drinks,Confectionery,Rice & Grains,Cooking Oil & Ghee,Spices & Seasonings",SEASONAL
+PROMO-0056,Vimto Ramadan Special 2024,فيمتو رمضان 2024,2024-03-04,2024-04-09,20,Juices & Drinks,PRODUCT_SPECIFIC
+PROMO-0057,National Day Celebration 2024,احتفالات اليوم الوطني 2024,2024-09-20,2024-09-24,23,"Snacks & Chips,Soft Drinks,Confectionery,Perfumes & Incense",NATIONAL_EVENT
+PROMO-0058,Founding Day Offers 2024,عروض يوم التأسيس 2024,2024-02-20,2024-02-23,22,"Confectionery,Perfumes & Incense,Fresh Produce",NATIONAL_EVENT
+PROMO-0059,White Friday Mega Sale 2024,تخفيضات الجمعة البيضاء 2024,2024-11-22,2024-11-30,30,"Electronics & Accessories,Personal Care,Cleaning & Household,Home & Kitchen",COMMERCIAL
+PROMO-0060,Back to School 2024,العودة للمدارس 2024,2024-08-15,2024-09-10,25,Stationery,SEASONAL
+PROMO-0061,Summer Cool Down 2024,تبريد الصيف 2024,2024-06-01,2024-08-31,10,"Water,Soft Drinks,Juices & Drinks,Frozen Food",SEASONAL
+PROMO-0062,Year End Clearance 2024,تصفيات نهاية السنة 2024,2024-12-20,2024-12-31,20,"Cleaning & Household,Personal Care,Home & Kitchen,Snacks & Chips",CLEARANCE
+PROMO-0063,Hajj & Umrah Essentials 2024,مستلزمات الحج والعمرة 2024,2024-06-02,2024-06-15,20,"Religious & Seasonal,Travel & Luggage,Personal Care,Health & Wellness",SEASONAL
+PROMO-0064,Eid Al-Adha Feast Deals 2024,عروض وليمة عيد الأضحى 2024,2024-06-11,2024-06-19,15,"Fresh Meat & Poultry,Spices & Seasonings,Rice & Grains,Cooking Oil & Ghee,Garden & Outdoor",SEASONAL
+PROMO-0065,BBQ Summer Festival 2024,مهرجان الشواء الصيفي 2024,2024-07-01,2024-08-15,12,"Fresh Meat & Poultry,Garden & Outdoor,Condiments & Pickles,Soft Drinks,Fresh Fish & Seafood",SEASONAL
+PROMO-0066,Pet Care Week 2024,أسبوع العناية بالحيوانات 2024,2024-03-01,2024-03-07,18,Pet Food & Supplies,COMMERCIAL
+PROMO-0067,Beauty & Wellness Week 2024,أسبوع الجمال والعناية 2024,2024-10-10,2024-10-20,25,"Cosmetics & Beauty,Fragrances,Personal Care,Perfumes & Incense",COMMERCIAL
+PROMO-0068,Riyadh Season Snack Fest 2024,مهرجان وجبات موسم الرياض 2024,2024-10-20,2024-12-15,10,"Snacks & Chips,Confectionery,Soft Drinks,Disposable & Party,Toys & Games",SEASONAL
+PROMO-0069,Healthy Ramadan 2024,رمضان صحي 2024,2024-03-11,2024-04-09,15,"Organic & Health Food,Nuts & Dried Fruits,Health & Wellness",SEASONAL
+PROMO-0070,Ramadan Kareem Offers 2025,عروض رمضان كريم 2025,2025-02-28,2025-03-29,15,"Fresh Dairy,Juices & Drinks,Confectionery,Rice & Grains,Cooking Oil & Ghee,Spices & Seasonings",SEASONAL
+PROMO-0071,Vimto Ramadan Special 2025,فيمتو رمضان 2025,2025-02-21,2025-03-29,20,Juices & Drinks,PRODUCT_SPECIFIC
+PROMO-0072,National Day Celebration 2025,احتفالات اليوم الوطني 2025,2025-09-20,2025-09-24,23,"Snacks & Chips,Soft Drinks,Confectionery,Perfumes & Incense",NATIONAL_EVENT
+PROMO-0073,Founding Day Offers 2025,عروض يوم التأسيس 2025,2025-02-20,2025-02-23,22,"Confectionery,Perfumes & Incense,Fresh Produce",NATIONAL_EVENT
+PROMO-0074,White Friday Mega Sale 2025,تخفيضات الجمعة البيضاء 2025,2025-11-22,2025-11-30,30,"Electronics & Accessories,Personal Care,Cleaning & Household,Home & Kitchen",COMMERCIAL
+PROMO-0075,Back to School 2025,العودة للمدارس 2025,2025-08-15,2025-09-10,25,Stationery,SEASONAL
+PROMO-0076,Summer Cool Down 2025,تبريد الصيف 2025,2025-06-01,2025-08-31,10,"Water,Soft Drinks,Juices & Drinks,Frozen Food",SEASONAL
+PROMO-0077,Year End Clearance 2025,تصفيات نهاية السنة 2025,2025-12-20,2025-12-31,20,"Cleaning & Household,Personal Care,Home & Kitchen,Snacks & Chips",CLEARANCE
+PROMO-0078,Hajj & Umrah Essentials 2025,مستلزمات الحج والعمرة 2025,2025-05-23,2025-06-05,20,"Religious & Seasonal,Travel & Luggage,Personal Care,Health & Wellness",SEASONAL
+PROMO-0079,Eid Al-Adha Feast Deals 2025,عروض وليمة عيد الأضحى 2025,2025-06-01,2025-06-09,15,"Fresh Meat & Poultry,Spices & Seasonings,Rice & Grains,Cooking Oil & Ghee,Garden & Outdoor",SEASONAL
+PROMO-0080,BBQ Summer Festival 2025,مهرجان الشواء الصيفي 2025,2025-07-01,2025-08-15,12,"Fresh Meat & Poultry,Garden & Outdoor,Condiments & Pickles,Soft Drinks,Fresh Fish & Seafood",SEASONAL
+PROMO-0081,Pet Care Week 2025,أسبوع العناية بالحيوانات 2025,2025-03-01,2025-03-07,18,Pet Food & Supplies,COMMERCIAL
+PROMO-0082,Beauty & Wellness Week 2025,أسبوع الجمال والعناية 2025,2025-10-10,2025-10-20,25,"Cosmetics & Beauty,Fragrances,Personal Care,Perfumes & Incense",COMMERCIAL
+PROMO-0083,Riyadh Season Snack Fest 2025,مهرجان وجبات موسم الرياض 2025,2025-10-20,2025-12-15,10,"Snacks & Chips,Confectionery,Soft Drinks,Disposable & Party,Toys & Games",SEASONAL
+PROMO-0084,Healthy Ramadan 2025,رمضان صحي 2025,2025-02-28,2025-03-29,15,"Organic & Health Food,Nuts & Dried Fruits,Health & Wellness",SEASONAL
